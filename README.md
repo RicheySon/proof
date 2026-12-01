@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://proof-smoky.vercel.app"><img src="https://img.shields.io/badge/Live_Gate-proof--smoky.vercel.app-0EA5C9?style=for-the-badge" alt="Live gate" /></a>
   <a href="https://www.openserv.ai/hackathon"><img src="https://img.shields.io/badge/Track-SERV_AgentKit-111111?style=for-the-badge" alt="AgentKit track" /></a>
-  <a href="https://github.com/henrysammarfo/proof"><img src="https://img.shields.io/badge/Repo-henrysammarfo%2Fproof-111111?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://github.com/RicheySon/proof"><img src="https://img.shields.io/badge/Repo-RicheySon%2Fproof-111111?style=for-the-badge&logo=github" alt="GitHub" /></a>
 </p>
 
 <p align="center">
